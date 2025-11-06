@@ -1,0 +1,102 @@
+:root {
+    --primary-color: #2c6981;
+    --secondary-color: #961844;
+    --accent-color: #ae8200;
+}
+
+/* Drop in text */
+@keyframes fade-in {
+    0% {
+        opacity: 0%;
+    }
+
+    100% {
+        opacity: 100%;
+    }
+}
+
+/* Blinking text */
+@keyframes blink-effect {
+    0% {
+        opacity: 0%;
+    }
+
+    100% {
+        opacity: 100%;
+    }
+
+}
+
+body {
+    font-family: 'calibri';
+}
+
+
+/* navigation bar */
+nav {
+    display: flex;
+    background: transparent;
+    justify-content: center;
+}
+
+nav ul {
+    display: flex;
+    /* flex-wrap: wrap; */
+    list-style: none;
+    margin-right: 10px;
+    /* gap: 5%; */
+}
+
+nav ul li {
+    flex-grow: 1;
+    flex-shrink: 1;
+    border-radius: 20px;
+    padding: 5px;
+}
+
+nav ul li :hover {
+    border-bottom: 1.5px solid var(--accent-color);
+}
+
+nav ul li a {
+    color: var(--primary-color);
+    text-decoration-line: none;
+    text-decoration-style: none;
+    text-decoration: none;
+}
+
+nav h1 {
+    color: var(--secondary-color);
+    font-size: 20pt;
+
+}
+
+/* End of navigation bar */
+
+/* Starter message */
+.message {
+    color: var(--primary-color);
+    margin-top: 25vh;
+    letter-spacing: 5px;
+}
+
+.message h1 {
+    animation: fade-in 3s ease-in;
+    font-size: 26pt;
+}
+
+.message h3 {
+    animation: blink-effect 3s infinite;
+    color: var(--accent-color);
+    font-weight: normal;
+    font-size: 18pt;
+}
+
+/* END  */
+
+/* footer */
+footer {
+    position: absolute;
+    bottom: 10px;
+    margin-left: 45%;
+}

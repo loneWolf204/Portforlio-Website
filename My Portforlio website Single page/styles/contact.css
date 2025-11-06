@@ -1,0 +1,50 @@
+.accounts ul{
+    display: flex;
+    list-style: none;
+    gap: 5%;
+    margin-right: 3%;
+    width: min-content;
+}
+.accounts ul li span h1{
+    color: var(--primary-color);
+}
+.accounts ul li span p{
+    color: var(--accent-color)
+}
+
+form{
+    border-radius: 10px;
+    border: 2px solid var(--primary-color);
+    padding: 30px;
+    margin-top: 1%;
+    width: 25%;
+}
+form input{
+    border-top : none ;
+    border-left: none;
+    border-right: none;
+    border-radius: 5px;
+    border-bottom: 2px solid var(--secondary-color);
+    padding: 1.5%;
+    margin-top: 15px;
+
+}
+form textarea{
+    border-top : none ;
+    border-left: none;
+    border-right: none;
+    border-radius: 5px;
+    border-bottom: 2px solid var(--secondary-color);
+    padding: 1.5%;
+    margin-top: 15px;
+
+}
+form button{
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: var(--primary-color);
+    color: black;
+    font-weight: bold;
+    width: 175px;
+}
